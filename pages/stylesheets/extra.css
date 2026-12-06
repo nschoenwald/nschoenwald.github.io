@@ -1,0 +1,39 @@
+/* Module tag under each feature name */
+.md-typeset .nt-module {
+  display: inline-block;
+  margin: -0.4em 0 0.6em;
+  padding: 0.1em 0.6em;
+  border-radius: 1em;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--nt-module-fg);
+  background: var(--nt-module-bg);
+}
+.md-typeset .nt-module--core {
+  --nt-module-fg: #2f5d8a;
+  --nt-module-bg: #2f5d8a1f;
+}
+.md-typeset .nt-module--dnd5e {
+  --nt-module-fg: #9c2b23;
+  --nt-module-bg: #9c2b231f;
+}
+[data-md-color-scheme="slate"] .md-typeset .nt-module--core {
+  --nt-module-fg: #8fbbe8;
+  --nt-module-bg: #8fbbe826;
+}
+[data-md-color-scheme="slate"] .md-typeset .nt-module--dnd5e {
+  --nt-module-fg: #f0948c;
+  --nt-module-bg: #f0948c26;
+}
+
+/* Feature names: a little room above, so long pages read as a list of features */
+.md-typeset h3 {
+  margin-top: 2em;
+}
+
+/* README images are sized for GitHub; keep them from overflowing on small screens */
+.md-typeset img {
+  max-width: 100%;
+  height: auto;
+}

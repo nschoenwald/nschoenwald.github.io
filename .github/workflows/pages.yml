@@ -1,0 +1,54 @@
+name: Publish site
+
+on:
+  push:
+    branches: [main]
+  # The Tweaks docs live in their own repos: rebuild daily, and by hand after a docs change there
+  # (gh workflow run pages.yml -R nschoenwald/nschoenwald.github.io).
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: nschoenwald/niks-foundry-tweaks
+          path: src/niks-foundry-tweaks
+          sparse-checkout: docs
+      - uses: actions/checkout@v4
+        with:
+          repository: nschoenwald/niks-dnd5e-tweaks
+          path: src/niks-dnd5e-tweaks
+          sparse-checkout: docs
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python tools/assemble.py --core src/niks-foundry-tweaks --dnd5e src/niks-dnd5e-tweaks
+      - run: mkdocs build
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,74 @@
+site_name: Modules by Nik
+site_description: Foundry VTT modules by Nik, and the docs of Nik's Tweaks.
+site_url: https://nschoenwald.github.io/
+docs_dir: docs  # built by tools/assemble.py from pages/ and the Tweaks repos' docs/ folders
+
+theme:
+  name: material
+  language: en
+  icon:
+    logo: material/dice-d20
+  features:
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - search.highlight
+    - search.suggest
+    - toc.follow
+    - content.code.copy
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - toc:
+      permalink: true
+      # GitHub-style anchors, so links written for the READMEs (and the dashboard's docs anchors) keep working
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - pymdownx.details
+  - pymdownx.superfences
+  - github-callouts
+
+nav:
+  - Home: index.md
+  - Nik's Tweaks:
+      - tweaks/index.md
+      - Settings Dashboard: tweaks/dashboard.md
+      - UI & Visuals: tweaks/ui-visuals.md
+      - Canvas & Tokens: tweaks/canvas-tokens.md
+      - Combat Flow: tweaks/combat-flow.md
+      - Rolls & Damage: tweaks/rolls-damage.md
+      - Conditions & Effects: tweaks/conditions-effects.md
+      - Utilities & Fixes: tweaks/utilities.md
+      - Silent Patches: tweaks/patches.md
+      - Module Compatibility: tweaks/compatibility.md
+      - For Module Developers: tweaks/developers.md
+
+not_in_nav: |
+  tweaks/go.md
+
+validation:
+  links:
+    anchors: warn

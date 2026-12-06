@@ -1,0 +1,10 @@
+.DS_Store
+# Built by tools/assemble.py and mkdocs
+/docs/
+/site/
+# The Tweaks repos, checked out by the workflow
+/src/
+.venv/
+__pycache__/
+# Notes for Claude Code: local only
+CLAUDE.md
