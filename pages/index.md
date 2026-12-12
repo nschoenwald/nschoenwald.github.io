@@ -28,6 +28,7 @@ Two modules that share one settings dashboard. **[Read the Tweaks docs](tweaks/i
 * **[Nik's Combat Music Maestro](https://github.com/nschoenwald/niks-combat-music-maestro)** – Plays the right music in combat, by priority, per encounter and per token, and pauses the ambience until the fight is over.
 * **[Nik's Token Tags](https://github.com/nschoenwald/niks-token-tags)** – Automatically numbers duplicate combatant NPCs (A, B, C…) with color-coded letter overlays.
 * **[Nik's Health Estimate](https://github.com/nschoenwald/niks-health-estimate)** – Shows how healthy a token looks, e.g. "Barely Injured" or "Near Death", without revealing its hit points. Works with more than 50 systems.
+* **[Nik's Hide NPC Names](https://github.com/nschoenwald/niks-hide-npc-names)** – Hides the names of NPCs from players on the map, in the combat tracker and in chat until you reveal them.
 * **[Nik's Shared NPC Initiative](https://github.com/nschoenwald/niks-shared-npc-initiative)** – Groups NPCs of the same type in combat so they share a single initiative roll.
 * **[Nik's Movement Control](https://github.com/nschoenwald/niks-movement-control)** – GM controls to toggle player movement and automatically restrict/allow movement on combat start and end.
 * **[Nik's Token Motion](https://github.com/nschoenwald/niks-token-motion)** – Tokens hop square by square like miniatures, lift and set down like chess pieces, or glide smoothly, and long moves no longer crawl across the map.
