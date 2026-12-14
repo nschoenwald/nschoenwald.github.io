@@ -87,6 +87,12 @@ Two modules that share one settings dashboard. **[Read the Tweaks docs](tweaks/i
     https://github.com/nschoenwald/niks-token-studio/releases/latest/download/module.json
     ```
 
+* **[Nik's Pause Tweaks](https://github.com/nschoenwald/niks-pause-tweaks)** – Design the banner of the paused game with your own image, text, font, position and animation. Fork of [Alternative Pause Icon](https://gitlab.com/Freeze020/pause-icon) by Freeze.
+
+    ```text
+    https://github.com/nschoenwald/niks-pause-tweaks/releases/latest/download/module.json
+    ```
+
 ## ⚙️ Utilities & System Management
 
 * **[Nik's Settings Locks](https://github.com/nschoenwald/niks-settings-locks)** – Soft-lock and hard-lock client settings and keybindings across all connected players.
