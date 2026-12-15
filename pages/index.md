@@ -50,6 +50,12 @@ Two modules that share one settings dashboard. **[Read the Tweaks docs](tweaks/i
     ```
 
 * **[Nik's Token Tags](https://github.com/nschoenwald/niks-token-tags)** – Automatically numbers duplicate combatant NPCs (A, B, C…) with color-coded letter overlays.
+* **[Nik's Token Color Marker](https://github.com/nschoenwald/niks-token-color-marker)** – Mark tokens with colors, numbers or images from a palette in the Token HUD, to tell creatures with the same image apart. Fork of [Token Color Marker](https://github.com/Gundancer/foundryvtt-token-color-marker) by Gundancer.
+
+    ```text
+    https://github.com/nschoenwald/niks-token-color-marker/releases/latest/download/module.json
+    ```
+
 * **[Nik's Health Estimate](https://github.com/nschoenwald/niks-health-estimate)** – Shows how healthy a token looks, e.g. "Barely Injured" or "Near Death", without revealing its hit points. Works with more than 50 systems. Fork of [Health Estimate](https://github.com/mclemente/healthEstimate) by mclemente and Shylight.
 
     ```text
