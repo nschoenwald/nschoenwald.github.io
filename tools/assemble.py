@@ -27,8 +27,8 @@ MODULES = {
 FEATURE_PAGES = {
     "ui-visuals": ("UI & Visuals", ["General Interface", "Sheets & Items", "Roll Dialogs", "Chat Log", "Compendiums"]),
     "canvas-tokens": ("Canvas & Tokens", ["Tokens & Token HUD", "Templates & Placement"]),
-    "combat-flow": ("Combat Flow", ["Combat Setup & Initiative", "Hit Points, Death & Dying", "Encounter End",
-                                    "Summons, Companions & Leveling"]),
+    "combat-flow": ("Combat Flow", ["Combat Setup & Initiative", "Hit Points, Death & Dying", "Short & Long Rests",
+                                    "Encounter End", "Summons, Companions & Leveling"]),
     "rolls-damage": ("Rolls & Damage", ["Attack & Damage Rolls", "Applying Damage & Healing", "Weapon Mastery"]),
     "conditions-effects": ("Conditions & Effects", ["Conditions", "Concentration & Incapacitation",
                                                     "Class Features & Spells", "Active Effects"]),
