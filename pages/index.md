@@ -109,6 +109,12 @@ Two modules that share one settings dashboard. **[Read the Tweaks docs](tweaks/i
     https://github.com/nschoenwald/niks-copy-environment/releases/latest/download/module.json
     ```
 
+* **[Nik's Dice Tray](https://github.com/nschoenwald/niks-dice-tray)** – A dice tray below the chat input and in a popout: click dice to build a roll formula with modifier and advantage, or drag a die anywhere to roll it. Fork of [Dice Tray](https://github.com/mclemente/fvtt-dice-tray) by Asacolips and Matheus Clemente.
+
+    ```text
+    https://github.com/nschoenwald/niks-dice-tray/releases/latest/download/module.json
+    ```
+
 * **[Nik's Show & Tell](https://github.com/nschoenwald/niks-show-and-tell)** – Share popout images to chat and paste image files directly into chat messages.
 * **[Nik's Zoom / Pan Options](https://github.com/nschoenwald/niks-zoom-pan-options)** – Touchpad and scroll wheel pan/zoom controls and canvas navigation enhancements. Fork of [Zoom/Pan Options](https://github.com/shemetz/ZoomPanOptions) by shemetz.
 
