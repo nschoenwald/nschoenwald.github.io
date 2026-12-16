@@ -23,6 +23,12 @@ Two modules that share one settings dashboard. **[Read the Tweaks docs](tweaks/i
 
 * **[Nik's Give & Take](https://github.com/nschoenwald/niks-give-and-take)** – Players hand items and money to other characters and the party, and take them from the party's stash.
 * **[Nik's DnD5e Effects Helper](https://github.com/nschoenwald/niks-dnd5e-effects-helper)** – Set up active effects with readable attribute names, tips, scale values and references, plus rule changes and their conditions with menus instead of JSON.
+* **[Nik's DnD5e Cover](https://github.com/nschoenwald/niks-dnd5e-cover)** – Works out Half, Three-Quarters and Total Cover for attacks and Dexterity saves from walls, creatures and regions, with a hover label for cover and distance. Rewrite of [Simple Cover 5e](https://github.com/Kapuzenjoe/simplecover5e) by Peterlankton.
+
+    ```text
+    https://github.com/nschoenwald/niks-dnd5e-cover/releases/latest/download/module.json
+    ```
+
 * **[Nik's NPC Weapon Masteries](https://github.com/nschoenwald/niks-npc-weapon-masteries)** – NPCs use the masteries of their weapons, optionally only from a minimum Challenge Rating.
 
     ```text
