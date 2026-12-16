@@ -76,6 +76,12 @@ Two modules that share one settings dashboard. **[Read the Tweaks docs](tweaks/i
     ```
 
 * **[Nik's Token Motion](https://github.com/nschoenwald/niks-token-motion)** – Tokens hop square by square like miniatures, lift and set down like chess pieces, or glide smoothly, and long moves no longer crawl across the map.
+* **[Nik's Rideable](https://github.com/nschoenwald/niks-rideable)** – Let tokens ride, carry, pilot and grapple other tokens and tiles, and follow each other. Rewrite of [Rideable](https://github.com/Saibot393/Rideable) by Saibot393.
+
+    ```text
+    https://github.com/nschoenwald/niks-rideable/releases/latest/download/module.json
+    ```
+
 * **[Nik's Tiny Change Logs](https://github.com/nschoenwald/niks-tiny-changelogs)** – Compact, single-line chat messages logging token HP and Temp HP changes.
 
 ## 🎨 Visuals & Display
