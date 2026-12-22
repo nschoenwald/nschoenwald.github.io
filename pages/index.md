@@ -35,6 +35,12 @@ Two modules that share one settings dashboard. **[Read the Tweaks docs](tweaks/i
     https://github.com/nschoenwald/niks-npc-weapon-masteries/releases/latest/download/module.json
     ```
 
+* **[Nik's Wild Magic Surge](https://github.com/nschoenwald/niks-wild-magic)** – Automates the 2024 Wild Magic Sorcerer: rolls surges after spells, puts the results on the caster, casts the random spells and summons the creatures, and handles Tides of Chaos, Controlled Chaos and Tamed Surge.
+
+    ```text
+    https://github.com/nschoenwald/niks-wild-magic/releases/latest/download/module.json
+    ```
+
 ## ⚔️ Combat & Token Tools
 
 * **[Nik's Action HUD](https://github.com/nschoenwald/niks-action-hud)** – Sleek, modern canvas-docked Action HUD for quick access to attacks, spells, inventory, and utility rolls.
@@ -93,7 +99,7 @@ Two modules that share one settings dashboard. **[Read the Tweaks docs](tweaks/i
 ## 🎨 Visuals & Display
 
 * **[Nik's Dynamic Roll Area](https://github.com/nschoenwald/niks-dynamic-roll-area)** – Dynamically restricts Dice So Nice 3D dice rolling area to exclude the sidebar / chat log across all screen resolutions and window sizes.
-* **[Nik's Dice](https://github.com/nschoenwald/niks-dice)** – 38 original 3D dice sets for Dice So Nice: dragon scales, molten rock, night sky, stained glass, clockwork and many more, 16 of them with animated glow.
+* **[Nik's Dice](https://github.com/nschoenwald/niks-dice)** – 60 original 3D dice sets for Dice So Nice: dragon scales, molten rock, night sky, stained glass, treasure, a hungry mimic and many more, 26 of them with animated glow.
 
     ```text
     https://github.com/nschoenwald/niks-dice/releases/latest/download/module.json
