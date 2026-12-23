@@ -140,6 +140,12 @@ Two modules that share one settings dashboard. **[Read the Tweaks docs](tweaks/i
     ```
 
 * **[Nik's Show & Tell](https://github.com/nschoenwald/niks-show-and-tell)** – Share popout images to chat and paste image files directly into chat messages.
+* **[Nik's Performance Hacks](https://github.com/nschoenwald/niks-performance-hacks)** – Makes animated lights and scenes with many tokens or walls cheaper to draw, and shows what each canvas layer costs. Based on ideas from [Prime Performance](https://github.com/Codas/foundryvtt-performance-hacks) by Codas.
+
+    ```text
+    https://github.com/nschoenwald/niks-performance-hacks/releases/latest/download/module.json
+    ```
+
 * **[Nik's Zoom / Pan Options](https://github.com/nschoenwald/niks-zoom-pan-options)** – Touchpad and scroll wheel pan/zoom controls and canvas navigation enhancements. Fork of [Zoom/Pan Options](https://github.com/shemetz/ZoomPanOptions) by shemetz.
 
     ```text
