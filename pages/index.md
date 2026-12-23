@@ -148,4 +148,10 @@ Two modules that share one settings dashboard. **[Read the Tweaks docs](tweaks/i
 
 * **[Nik's Scene Transformations](https://github.com/nschoenwald/niks-scene-transformations)** – Rotate scenes or add playable space around them, with tokens, walls, lights, tiles and regions moved along so everything stays in place.
 * **[Nik's Wall Height](https://github.com/nschoenwald/niks-wall-height)** – Give walls a bottom and top elevation, so tokens, lights and sounds above or below a wall ignore it.
+* **[Nik's Wall Enhancement](https://github.com/nschoenwald/niks-wall-enhancement)** – Build walls faster: drag connected walls together, snap to wall points, join, split and nudge walls, draw them freehand, and turn drawings into walls.
+
+    ```text
+    https://github.com/nschoenwald/niks-wall-enhancement/releases/latest/download/module.json
+    ```
+
 * **[Nik's Scene Defaults](https://github.com/nschoenwald/niks-scene-defaults)** – Set your own defaults for new scenes (grid, vision, fog, lighting, background and more), so you don't have to change them on every scene.
