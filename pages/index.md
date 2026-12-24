@@ -139,6 +139,12 @@ Two modules that share one settings dashboard. **[Read the Tweaks docs](tweaks/i
     https://github.com/nschoenwald/niks-dice-tray/releases/latest/download/module.json
     ```
 
+* **[Nik's Picky Adventurer](https://github.com/nschoenwald/niks-picky-adventurer)** – Import only the adventure documents you pick, from a checkbox tree with search, instead of the whole adventure. Based on [Picky Adventurer](https://github.com/kaelad02/pickyadventurer) by kaelad.
+
+    ```text
+    https://github.com/nschoenwald/niks-picky-adventurer/releases/latest/download/module.json
+    ```
+
 * **[Nik's Show & Tell](https://github.com/nschoenwald/niks-show-and-tell)** – Share popout images to chat and paste image files directly into chat messages.
 * **[Nik's Performance Hacks](https://github.com/nschoenwald/niks-performance-hacks)** – Makes animated lights and scenes with many tokens or walls cheaper to draw, and shows what each canvas layer costs. Based on ideas from [Prime Performance](https://github.com/Codas/foundryvtt-performance-hacks) by Codas.
 
